@@ -1,0 +1,30 @@
+type: memory_DCL
+osVersion: google/tegu/tegu:16/BP4A.251205.006.E1/2025122500:user/release-keys
+package: com.spotify.music:136060751, targetSdk 36
+
+package: com.spotify.music:136060751
+
+DCL denial type: InMemoryDexFile
+process: com.spotify.music
+thread: ComScoreBackgroundThread
+
+java.lang.SecurityException
+	at android.ext.dcl.DynCodeLoading.checkInMemoryDexFileOpen(DynCodeLoading.java:81)
+	at dalvik.system.DexFile.openInMemoryDexFilesNative(Native Method)
+	at dalvik.system.DexFile.openInMemoryDexFiles(DexFile.java:428)
+	at dalvik.system.DexFile.<init>(DexFile.java:136)
+	at dalvik.system.DexPathList.initByteBufferDexPath(DexPathList.java:264)
+	at dalvik.system.BaseDexClassLoader.<init>(BaseDexClassLoader.java:226)
+	at dalvik.system.InMemoryDexClassLoader.<init>(InMemoryDexClassLoader.java:40)
+	at dalvik.system.InMemoryDexClassLoader.<init>(InMemoryDexClassLoader.java:52)
+	at dalvik.system.InMemoryDexClassLoader.<init>(InMemoryDexClassLoader.java:63)
+	at com.comscore.android.util.jni.AndroidJniHelper.setContextNative(Native Method)
+	at com.comscore.android.util.jni.AndroidJniHelper.setContext(SourceFile:11)
+	at com.comscore.Analytics.start(SourceFile:13)
+	at p.icb.b(SourceFile:60)
+	at p.lcb.handleMessage(SourceFile:87)
+	at android.os.Handler.dispatchMessage(Handler.java:128)
+	at android.os.Looper.dispatchMessage(Looper.java:333)
+	at android.os.Looper.loopOnce(Looper.java:263)
+	at android.os.Looper.loop(Looper.java:367)
+	at android.os.HandlerThread.run(HandlerThread.java:139)
